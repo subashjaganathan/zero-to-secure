@@ -17,39 +17,33 @@
     "qwik": "qwik"
   },
   "devDependencies": {
-    "@builder.io/qwik-city": "^1.1.4",
+    "@builder.io/qwik-city": "^1.20.5",
     "@types/js-yaml": "^4.0.9",
-    "@types/node": "^20.11.16",
-    "@typescript-eslint/eslint-plugin": "^6.20.0",
-    "@typescript-eslint/parser": "^6.20.0",
+    "@types/node": "^22.0.0",
+    "@typescript-eslint/eslint-plugin": "^8.0.0",
+    "@typescript-eslint/parser": "^8.0.0",
     "autoprefixer": "^10.4.13",
     "daisyui": "^3.0.2",
-    "eslint": "^8.56.0",
-    "eslint-plugin-qwik": "^1.4.3",
-    "js-yaml": "^4.1.0",
+    "eslint": "^8.57.0",
+    "eslint-plugin-qwik": "^1.20.5",
+    "js-yaml": "^4.3.2",
     "postcss": "^8.4.21",
     "tailwindcss": "^3.2.4",
     "typescript": "^5.3.3",
-    "vite": "^4.0.4",
-    "vite-tsconfig-paths": "^4.3.1"
+    "vite": "^7.0.0",
+    "vite-tsconfig-paths": "^5.1.4",
+    "sharp": "^0.35.6"
   },
   "dependencies": {
-    "@builder.io/qwik": "^1.1.4",
+    "@builder.io/qwik": "^1.20.5",
     "@tailwindcss/typography": "^0.5.10",
-    "chart.js": "^4.4.1",
     "marked": "^12.0.0",
-    "progressbar.js": "^1.1.1",
-    "qwik-transition": "^0.0.7",
-    "sharp": "^0.32.6"
+    "qwik-transition": "^0.0.7"
   },
   "resolutions": {
-    "sharp": "^0.32.6"
+    "sharp": "^0.35.6"
   },
-  "allowScripts": {
-    "esbuild@0.19.12": true,
-    "esbuild@0.17.6": true,
-    "esbuild@0.14.47": true,
-    "esbuild@0.18.20": true,
-    "sharp@0.32.6": true
+  "overrides": {
+    "sharp": "^0.35.6"
   }
 }
