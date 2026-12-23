@@ -282,3 +282,5 @@
   from { transform: scaleX(0); }
   to { transform: scaleX(1); }
 }
+
+.checklistItemDescription, .checklistItemDescription p { font-size: 0.9375rem; line-height: 1.6; }

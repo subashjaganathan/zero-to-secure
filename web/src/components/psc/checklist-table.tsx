@@ -288,7 +288,7 @@ export default component$((props: { section: Section }) => {
               <td>
                 <label
                   for={`done-${itemId}`}
-                  class={`text-[0.95rem] font-medium leading-snug ${isIgnored(itemId) ? 'line-through' : 'cursor-pointer'}`}>
+                  class={`text-base font-semibold leading-snug ${isIgnored(itemId) ? 'line-through' : 'cursor-pointer'}`}>
                   {item.point}
                 </label>
               </td>

@@ -6,11 +6,13 @@
 
 🔗 **https://subashjaganathan.github.io/zero-to-secure/**
 
-A checklist of 278 specific, plain-English things you can do to make your digital life harder to attack. You work through it at your own pace, ticking items off as you go.
+A checklist of 317 specific, plain-English things you can do to make your digital life harder to attack. You work through it at your own pace, ticking items off as you go.
 
 ## How to use it
 
-Open the site and start with **Getting Started**. It's six short questions that help you decide what you're actually protecting and who from. Ten minutes there tells you which of the remaining checks matter for you and which you can skip. Nobody needs all 278, and trying to do everything is the fastest way to give up.
+Open the site and start with **Getting Started**. It's six short questions that help you decide what you're actually protecting and who from. Ten minutes there tells you which of the remaining checks matter for you and which you can skip. Nobody needs all 317, and trying to do everything is the fastest way to give up.
+
+If something has already gone wrong, go straight to **Hacked or Scammed**: it lists what to do first, in order. **Scams & Fraud** covers the calls, messages and payment tricks behind most losses, and **Family & Children** helps you protect the people around you.
 
 From there, pick whichever area is most relevant and work down it. Each item explains what the risk is and what to do about it, so you're not just following instructions blindly.
 

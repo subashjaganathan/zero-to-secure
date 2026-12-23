@@ -1,13 +1,13 @@
 - title: Getting Started
   slug: getting-started
-  description: Working out which of the other 272 items actually apply to you
+  description: Working out which of the other checks actually apply to you
   icon: compass
   color: sky
   intro: >-
     This checklist is long on purpose - it covers everyone from someone who just wants fewer spam calls to
     someone with a genuine reason to fear a well-resourced adversary. Almost nobody should do all of it.
     Before working through the sections, spend ten minutes deciding what you are protecting and from whom.
-    That single decision is what turns a list of 272 suggestions into a plan you can finish.
+    That single decision is what turns a list of hundreds of suggestions into a plan you can finish.
   checklist:
   - point: Decide What You're Actually Protecting
     priority: Essential
@@ -65,6 +65,190 @@
       the sections you have completed. Your progress is saved in this browser, so you can see what you did
       last time.
 
+- title: Hacked or Scammed
+  slug: hacked-or-scammed
+  description: What to do first, in order, when something has already gone wrong
+  icon: alert
+  color: red
+  intro: >-
+    Take a breath, then work down this list in order. Money first, then your email, then everything else.
+    Speed matters more than getting it perfect. **If you are in India and money has left your account, call
+    1930 now** and come back to this page afterwards. You can also report at [cybercrime.gov.in](https://cybercrime.gov.in).
+  checklist:
+  - point: Lost Money? Call 1930 and Your Bank Immediately
+    priority: Essential
+    details: >-
+      In India, 1930 is the national cyber fraud helpline. The operator passes the details to the banks involved so
+      they can try to hold the money before it moves on, and every minute counts. Then call your bank on the number
+      printed on your card, block the card or UPI, and ask for a complaint number. Outside India, call your bank
+      first, then your local police or fraud reporting service.
+  - point: Stop Talking to the Scammer
+    priority: Essential
+    details: >-
+      End the call. You do not owe them an explanation. Do not pay a "fee" to get your money back, and do not
+      follow any more instructions, even if they threaten you. Do not delete the chat: you will need it as evidence.
+  - point: Disconnect a Device Someone Else Is Controlling
+    priority: Essential
+    details: >-
+      If you installed a screen-sharing or remote-support app, or your device is behaving on its own, turn off Wi-Fi
+      and mobile data now. Use a different, trusted device for the next steps. Leave the affected one switched on if
+      you plan to report the crime, because some evidence disappears when it restarts.
+  - point: Save the Evidence Before You Clean Up
+    priority: Essential
+    details: >-
+      Take screenshots of messages, phone numbers, UPI IDs, account numbers, web addresses and transaction IDs, with
+      dates and times visible. Export the chat if the app allows it. Keep the original messages and emails, not only
+      pictures of them. Investigators can do far more with originals.
+  - point: Take Back Your Email Account First
+    priority: Essential
+    details: >-
+      Whoever controls your email can reset almost every other password. From a clean device, change the password,
+      sign out of all other sessions, and turn on two-factor authentication. Then check for forwarding rules,
+      filters and recovery numbers that you did not add. Attackers leave these behind to keep reading your mail.
+  - point: Change Passwords in the Right Order
+    priority: Essential
+    details: >-
+      Email first, then banking and payments, then your phone's Apple or Google account, then social media. Start
+      with any account that shared the stolen password. Do it from a clean device, or the new passwords may be
+      stolen too.
+  - point: Recover a Hijacked WhatsApp Account
+    priority: Essential
+    details: >-
+      Register your number again in WhatsApp. The six-digit code sent to you signs the attacker out. If they set a
+      two-step PIN, you may have to wait seven days, but they are already locked out of your account. Afterwards,
+      open Linked Devices and remove anything you do not recognise. Warn your contacts by another route, because
+      they are probably being asked for money in your name.
+  - point: File a Written Complaint
+    priority: Essential
+    details: >-
+      In India, complete your report at [cybercrime.gov.in](https://cybercrime.gov.in) and keep the acknowledgement
+      number. Crimes against women and children can be reported there too. You may also go to any police station or
+      cyber crime cell. Banks and insurers usually ask for this paperwork.
+  - point: Get Private Images Taken Down
+    priority: Essential
+    details: >-
+      If someone is threatening to share intimate images, do not pay: paying usually leads to more demands.
+      [StopNCII.org](https://stopncii.org) for adults, and [Take It Down](https://takeitdown.ncmec.org) for pictures
+      taken when you were under 18, create a digital fingerprint on your own device so that participating platforms
+      can block the image. The picture itself is never uploaded. In India, also report it at cybercrime.gov.in.
+  - point: Check for Loans and SIM Cards in Your Name
+    priority: Optional
+    details: >-
+      If your ID documents leaked, look at your credit report for loans that you did not take. In India,
+      [Sanchar Saathi](https://www.sancharsaathi.gov.in) shows the mobile connections registered in your name and
+      lets you report the ones that are not yours.
+  - point: Expect a Second Scam
+    priority: Essential
+    details: >-
+      Victims are often contacted again by "recovery agents", "lawyers" or "cyber police" who promise to get the
+      money back for a fee. This is the same fraud, or its next chapter. Real police and banks do not charge you to
+      investigate.
+  - point: Know When to Wipe the Device
+    priority: Advanced
+    details: >-
+      Once the evidence is safe and your report is filed, a factory reset is the most reliable way to remove unknown
+      malware. Back up photos and documents only, not apps, and reinstall everything from the official store. If the
+      case is serious, let an investigator image the device first.
+- title: Scams & Fraud
+  slug: scams-and-fraud
+  description: Spotting the calls, messages and payment tricks that empty bank accounts
+  icon: call
+  color: orange
+  intro: >-
+    Most people who lose money online are not hacked. They are talked into it. Nearly every scam uses the same three
+    ingredients: **authority, fear and urgency**. Learn these patterns once and you will recognise the next one,
+    even when the story is new. Several examples are from India, but the tricks travel everywhere.
+  checklist:
+  - point: Agree on a Pause Rule
+    priority: Essential
+    details: >-
+      Never pay, share or install anything during an unexpected call. Hang up, wait ten minutes, and call the
+      organisation back on a number you found yourself. A real bank, police officer or courier will still be there.
+      A scammer cannot survive the pause.
+  - point: Know That Police Do Not Arrest People on Video Calls
+    priority: Essential
+    details: >-
+      In a "digital arrest" scam, someone posing as the police, CBI, customs or a judge keeps you on camera for hours
+      and demands money to clear your name. India's cyber crime centre, I4C, has said plainly that these agencies do
+      not arrest people over video calls. Cut the call, tell someone you trust, and report it to 1930.
+  - point: Never Enter Your UPI PIN to Receive Money
+    priority: Essential
+    details: >-
+      A UPI PIN is only for sending money. You never need it, or a QR code scan, to receive a refund, a prize or a
+      payment for something you are selling. If you are asked for it, money is about to leave your account.
+  - point: Check the Name Before You Scan and Pay
+    priority: Essential
+    details: >-
+      Scammers paste their own QR stickers over a shop's code. After scanning, read the payee name on the screen and
+      confirm it with the shopkeeper before you enter your PIN.
+  - point: Never Share an OTP, Even With "The Bank"
+    priority: Essential
+    details: >-
+      A one-time password is a key to your account. No bank, delivery agent, telecom company or government officer
+      needs you to read it out. Read the whole message, because it often says exactly what the code will approve.
+  - point: Do Not Install Apps Sent as Files
+    priority: Essential
+    details: >-
+      Fake wedding invitations, traffic fines, electricity bills and bank updates are sent on WhatsApp as APK files.
+      Once installed, they can read your messages and one-time passwords. Install apps only from the official store,
+      and keep "install unknown apps" switched off.
+  - point: Refuse Screen Sharing and Remote Support
+    priority: Essential
+    details: >-
+      Nobody helping with a refund or KYC update needs to see your screen. Screen sharing shows your passwords and
+      one-time codes as they appear. If a caller asks you to install a remote-access app, end the call.
+  - point: Do Not Dial Codes That a Caller Gives You
+    priority: Essential
+    details: >-
+      Codes that start with `*401*` can forward your calls to the scammer, including calls that read out one-time
+      passwords. If you already dialled one, dial `##002#` to cancel all call forwarding on most networks, then
+      check with your operator.
+  - point: Be Suspicious of Guaranteed Returns
+    priority: Essential
+    details: >-
+      Investment groups on WhatsApp and Telegram show fake profits, and even allow a small withdrawal to win your
+      trust. The large deposit never comes back. In India, check that an adviser or broker is registered on the
+      [SEBI website](https://www.sebi.gov.in), and never invest through a link from a chat group.
+  - point: Walk Away From Paid Tasks and Easy Jobs
+    priority: Essential
+    details: >-
+      Jobs that pay you to like videos or write reviews turn into requests for a deposit to "unlock" your earnings.
+      A real employer never asks you to pay to be paid. Be just as careful with overseas job offers that arrive
+      through a chat message.
+  - point: Avoid Instant Loan Apps
+    priority: Essential
+    details: >-
+      Predatory loan apps ask for your contacts and photos, then use them to threaten you. Borrow only from a lender
+      regulated by the [Reserve Bank of India](https://www.rbi.org.in), or by the regulator in your country, and
+      never give a loan app access to your contacts or gallery.
+  - point: Do Not Lend Your Bank Account or SIM
+    priority: Essential
+    details: >-
+      Offers to rent your bank account, or to receive and pass on money for a commission, are money laundering. The
+      account is in your name, so the police will come to you first. Students are a favourite target.
+  - point: Confirm Urgent Requests From Family
+    priority: Essential
+    details: >-
+      A hacked account or a cloned voice can sound exactly like your child or your boss. Call the person back on
+      their usual number, or ask for a family code word that has never been shared online.
+  - point: Set Daily Limits on Payments
+    priority: Optional
+    details: >-
+      Lower your daily UPI, card and net banking limits, and switch off international and online card use until you
+      need it. If something goes wrong, the limit caps the damage. Keep savings in an account that is not linked to
+      any payment app.
+  - point: Lock Your Aadhaar Biometrics
+    priority: Optional
+    details: >-
+      In India, you can lock your fingerprint and iris data through [UIDAI](https://uidai.gov.in) so that nobody can
+      use a copied fingerprint, and unlock it when you need it. Share a masked Aadhaar, which hides the first eight
+      digits, whenever the full number is not required.
+  - point: Report Scam Calls, Even If You Lost Nothing
+    priority: Optional
+    details: >-
+      Reports help block numbers before they reach someone more vulnerable. In India, use Chakshu on
+      [Sanchar Saathi](https://www.sancharsaathi.gov.in) for suspicious calls, SMS and WhatsApp messages. If money
+      was lost, call 1930 instead.
 - title: Authentication
   slug: authentication
   description: Securing your online account login credentials
@@ -2249,3 +2433,71 @@
       AI tools confidently produce wrong answers ("hallucinations") and can be manipulated by attackers.
       Independently verify security, legal, medical, or financial advice from an AI before acting on it, and
       never run code or commands suggested by an AI without understanding what they do.
+- title: Family & Children
+  slug: family-and-children
+  description: Keeping parents, partners and children safe without spying on them
+  icon: family
+  color: teal
+  intro: >-
+    You may be careful, but the people around you share your Wi-Fi, your photos and often your passwords. A few calm
+    conversations protect a family better than any app. Aim for trust: people who are afraid of being blamed hide
+    problems until it is too late.
+  checklist:
+  - point: Make It Safe to Tell You
+    priority: Essential
+    details: >-
+      Tell your children and your parents that they will never be in trouble for reporting a mistake. Shame is what
+      scammers and blackmailers depend on. Early news is the difference between a scare and a disaster.
+  - point: Choose a Family Code Word
+    priority: Essential
+    details: >-
+      Pick a word that everybody knows and nobody posts online. Anyone who calls in an emergency asking for money
+      must say it. This defeats cloned voices as well as ordinary impostors.
+  - point: Set Up Your Parents' Phones With Them
+    priority: Essential
+    details: >-
+      Sit together for an hour. Turn on automatic updates, a screen lock and two-step verification on WhatsApp,
+      remove apps nobody uses, and block installs from unknown sources. Save the 1930 helpline and the bank's real
+      number in their contacts.
+  - point: Give Each Child Their Own Account
+    priority: Essential
+    details: >-
+      Use a child account through Google Family Link or Apple Family Sharing, with their true age. It limits adverts,
+      purchases and strangers by default. Avoid handing over your own unlocked phone, which holds your bank and email.
+  - point: Talk About Strangers in Games and Chats
+    priority: Essential
+    details: >-
+      Games are social networks too. Teach children that someone who asks for secrecy, pictures, or a move to another
+      app is a warning sign, however friendly they seem. Turn off chat with strangers in the game's settings.
+  - point: Have a Plan for Blackmail Over Images
+    priority: Essential
+    details: >-
+      Teenagers are tricked into sending a picture, then threatened. Tell them in advance: stop replying, do not pay,
+      keep the messages, and come to me. [Take It Down](https://takeitdown.ncmec.org) helps to block images of anyone
+      under 18. In India, a child can call Childline on 1098.
+  - point: Think Before Posting Your Children
+    priority: Optional
+    details: >-
+      School uniforms, birthdays, live locations and full names help strangers build a profile. Share with a small
+      private group, hide faces or school badges when the post is public, and ask older children first.
+  - point: Protect Purchases on Shared Devices
+    priority: Optional
+    details: >-
+      Require a password or fingerprint for every purchase, and remove saved cards from devices that children use.
+      Accidental in-game purchases are common and hard to recover.
+  - point: Use a Family Password Manager
+    priority: Optional
+    details: >-
+      A shared vault stops passwords travelling over WhatsApp. Everyone keeps a private vault, and the shared one
+      holds the Wi-Fi, streaming and utility logins. It also makes emergencies easier to handle.
+  - point: Prefer Agreements to Secret Monitoring
+    priority: Optional
+    details: >-
+      Hidden tracking apps break trust, and many leak the data they collect. Agree together on bedtimes, locations
+      and which apps are allowed, and loosen the rules as children grow. Never install tracking software on another
+      adult's phone: it is abuse, and in many places a crime.
+  - point: Leave Instructions for Your Digital Life
+    priority: Advanced
+    details: >-
+      Set up Google Inactive Account Manager and an Apple Legacy Contact, and write down where important accounts and
+      documents are kept. Store it with your will or in a sealed envelope, not in an email.

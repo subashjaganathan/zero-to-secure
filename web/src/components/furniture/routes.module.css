@@ -1,0 +1,16 @@
+/* Four ways in, by situation. The urgent one is filled so it is found first. */
+.title { margin: 0 0 1rem; font-weight: 600; font-size: 1.5rem; line-height: 1.25; }
+.list { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.75rem; margin: 0; padding: 0; list-style: none; }
+.route { display: flex; flex-direction: column; height: 100%; padding: 1.25rem; border: 1px solid hsl(var(--b3)); border-radius: 0.75rem; background: hsl(var(--b1)); color: hsl(var(--bc)); }
+.route svg { margin-bottom: 1.5rem; color: hsl(var(--p)); fill: currentColor; }
+.route strong { font-size: 1.0625rem; font-weight: 600; line-height: 1.35; }
+.route span { margin-top: 0.25rem; font-size: 0.9375rem; line-height: 1.45; color: hsl(var(--bc) / 0.72); }
+.route:hover { border-color: hsl(var(--p)); }
+.urgent { border-color: #b3261e; background: #b3261e; color: #fff; }
+.urgent svg { color: #fff; }
+.urgent span { color: #ffe3e0; }
+.urgent:hover { border-color: #8f1d17; background: #8f1d17; }
+.helpline { margin: 1rem 0 0; font-size: 1rem; line-height: 1.6; color: hsl(var(--bc) / 0.8); }
+.helpline a { color: hsl(var(--p)); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 900px) { .list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 480px) { .list { grid-template-columns: minmax(0, 1fr); } .route svg { margin-bottom: 0.75rem; } }

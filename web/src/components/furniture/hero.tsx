@@ -28,6 +28,8 @@ export default component$(() => {
   return (
     <section class={styles.hero}>
       <div class={styles.inner}>
+        <div class={styles.top}>
+        <div class={styles.copy}>
         <p class={styles.eyebrow}>Personal security &amp; privacy checklist</p>
 
         <h1 class={styles.title}>Zero to Secure</h1>
@@ -44,6 +46,10 @@ export default component$(() => {
           <a href={withBase("/checklist")} class={['btn', styles.secondary]}>
             Browse all {sectionCount} areas
           </a>
+        </div>
+
+        </div>
+        <img class={styles.art} src={withBase("/art-secure.webp")} width={1200} height={960} alt="" />
         </div>
 
         <dl class={styles.stats}>

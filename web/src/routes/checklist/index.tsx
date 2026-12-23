@@ -120,7 +120,7 @@ export const head: DocumentHead = {
   meta: [
     {
       name: "description",
-      content: "Browse and search every check across all 15 areas of digital security and privacy.",
+      content: "Browse and search every check across every area of digital security and privacy.",
     },
   ],
 };

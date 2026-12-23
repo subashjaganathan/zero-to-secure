@@ -24,6 +24,18 @@
   -webkit-mask-image: radial-gradient(60% 80% at 85% 40%, #000 0%, transparent 70%);
 }
 
+.top {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.art {
+  width: 100%;
+  height: auto;
+}
+
 .inner > * {
   animation: zts-rise 0.7s cubic-bezier(0.16, 1, 0.3, 1) both;
 }
@@ -35,7 +47,7 @@
 .inner {
   max-width: 72rem;
   margin: 0 auto;
-  padding: 4.5rem 1.5rem 3rem;
+  padding: 2.5rem 1.5rem 3rem;
 }
 
 .eyebrow {
@@ -85,7 +97,7 @@
 .stats {
   display: flex;
   flex-wrap: wrap;
-  margin: 3rem 0 0;
+  margin: 1.5rem 0 0;
   padding-top: 1.25rem;
   border-top: 1px solid hsl(var(--b3));
 }
@@ -112,6 +124,11 @@
   letter-spacing: -0.02em;
   font-variant-numeric: tabular-nums;
   color: hsl(var(--bc));
+}
+
+@media (max-width: 860px) {
+  .top { grid-template-columns: minmax(0, 1fr); }
+  .art { max-width: 30rem; margin: 0 auto; }
 }
 
 @media (max-width: 640px) {
